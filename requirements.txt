@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+plotly
+streamlit
+torch
+scikit-learn
+joblib
+xarray
+netCDF4

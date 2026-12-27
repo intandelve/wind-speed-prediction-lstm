@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Raw ERA5 data
+data/raw/*.nc
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Large/intermediate dataset files
+data/raw/
